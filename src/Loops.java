@@ -21,9 +21,13 @@ void main() {
     // Below, create a while loop that checks if calibrationTime is less than 5
     // if that is true, print "Calibrating", then increase calibrationTime by one
     // when calibrationTime is no longer less than 5, print "Done!"
-    int calibrationTime;
-
-
+    int calibrationTime = 0;
+    while (calibrationTime > 5) {
+      calibrationTime++;  
+    }
+    if (calibrationTime == 5); {
+        System.out.println("done!");
+    }
 
 
 
@@ -34,6 +38,9 @@ void main() {
     // then decrease `timer` by one.
     // Inside the for loop, include a print statement that prints "time left "
     // and the variable `timer`
+    for(int timer = 15; timer >= 0; timer --) {
+        System.out.println("time left" + timer);
+    }
 
 
 

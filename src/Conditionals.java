@@ -4,6 +4,8 @@
  * SPDX-License-Identifier: BSD-3-Clause
  */
 
+import java.util.Set;
+
 class Drivetrain {
     /**
      * Dummy function that spins drivetrain motors at the specified speed.
@@ -23,23 +25,42 @@ void main() {
     // to turn on (shooterVelocity = 1) or turn off (shooterVelocity = 0) the
     // shooter motors. Then print the value of `shooterVelocity`. After running,
     // change `shooterEnabled` to `true` and re-run; the code should now print 1.
-    boolean shooterEnabled = false;
-
+    boolean shooterEnabled = true;
+    int shooterVelocity = 0;
+    if (shooterEnabled) {
+        shooterVelocity = 1;
+        System.out.println("shooter is enabled");
+    } else {
+        System.out.println("shooter is disabled");
+    }
+    System.out.println(shooterVelocity);
 
     // Print "Success!" if `statusCode` is equal to 0. Otherwise, if `statusCode`
     // is NOT EQUAL to 1, print "User exited code." Else, print "There was an error."
     // After running, change `statusCode` to 0, then 2; the code should print
     // "Success!" and "User exited code." respectively.
-    int statusCode = 1;
-
-
+    int statusCode = 0;
+    if (statusCode == 0) {
+        System.out.println("Success!");
+    }else if (statusCode != 1) {
+        System.out.println("user is exited code");
+    }else {
+        System.out.println("Their was an error");
+    }
+        
     // If `input` is greater than or equal to 5, print "Controller input detected."
     // Otherwise, print "Discarding input." and set `input` to 0. Then, below the conditional
     // statement, call `drivetrain.setThrottle()`, passing in the variable `input`.
     // After running the code, change `input` to 2; the code should now print
     // "Discarding input."
-    int input = 20;
-
+    int input = 2;
+    if (input >= 5) {
+     System.out.println("Controller input detected");   
+    } else if (input < 5) {
+        input = 0;
+        System.out.println("discarding imput");
+    } 
+     drivetrain.setThrottle(input);
 
     // If the value of `shooterAngleDeg` exceeds 75 degrees OR is less than 10 degrees,
     // print "The shooter has been stopped." Otherwise, print "The shooter is moving."
@@ -52,6 +73,7 @@ void main() {
     // using logical operators. Then print the value of `intakeEnabled`.
     // After running, change `intakeDisabled` to `true`; the code should now print
     // `false`.
-    boolean intakeDisabled = false;
-
+    boolean intakeDisabled = true;
+    boolean intakeEnabled = true;
+    System.out.println(!intakeEnabled || !intakeDisabled);
 }
