@@ -53,6 +53,13 @@ void main() {
     // Inside the for loop, have an if statement that checks if `timer`
     // is less than or equal to 0. If so, set the drivetrain speed to 0
     // If the `timer` is less than or equal to 15, set the speed to one
-
-
+    for (int timer = 15; timer >= 0; timer--) {
+        if (timer <= 0) {
+            drivetrain.setThrottle(0);
+        } else if (timer <= 15) {
+            drivetrain.setThrottle(1);
+        }
+    }
 }
+
+
