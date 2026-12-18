@@ -4,6 +4,27 @@
  * SPDX-License-Identifier: BSD-3-Clause
  */
 
+import javax.lang.model.util.Elements.Origin;
+
+public class Classes {
+    private final double X;
+    private final double Y;
+    Classes (double X , double Y) {
+        this.X = X; 
+        this.Y = Y;
+    }
+    public double getX() {
+        return X;
+    }
+
+    public double getY() {
+        return Y;
+    }
+    public static final Point ORIGIN = new Point(0, 0);
+}
+    
+   
+
 // Complete the class definition below. First, add two private final fields:
 // `x` and `y`, both of type `double`. Then, define a public constructor
 // `Point(double x, double y)`, and getter methods `getX()` and `getY()`.
@@ -12,11 +33,17 @@
 // with x = 0 and y = 0.
 
 
+
 void main() {
     // Create two `Point` objects: one representing the point (2, 5) and stored
     // in the variable `pointOne`, and the other representing the point (3, 0)
     // and stored in the variable `pointTwo`.
+     Point pointOne = new Point(-4, 0);
+     Point pointTwo = new Point(-5, 5);
+     System.out.println(pointOne.getX());
+     System.out.println(pointTwo.getY());
 
+        
 
     // On two separate lines, print the x-coordinate of pointOne,
     // and the y-coordinate of pointTwo, using the `Point` class's getter functions.
@@ -27,7 +54,12 @@ void main() {
     // After the code runs, change `pointOne`'s x-coordinate to -4, and
     // `pointTwo`'s x-coordinate to -5; the code should now print
     // "Point one is farther right!"
-
+ if (pointOne.getX() > pointTwo.getX()) {
+    System.out.println("point one is farther right!");
+ 
+ if (pointTwo.getX() > pointOne.getX()) 
+    System.out.println("point two is father right");
+ }
 
     // Using the same getter functions, use conditional statements
     // to handle the following six cases:
@@ -39,6 +71,15 @@ void main() {
     // 6. Print "p2 origin" if `pointTwo` is at the origin.
     // After the code runs, change `pointOne` to (0, 0) and `pointTwo` to (0, 3).
     // You should now see "p1 x-axis", "p1 y-axis", "p1 origin", and "p2 y-axis".
+if (pointOne.getY() == 0) {
+ System.out.println("p1 x-axis");
+ if (pointOne.getX() == 0) {
+if (pointOne = ORIGIN) {
+    
+}
+ }
+}
+
 
 
     // Lastly, print "p1 equals p2!" if `pointOne` and `pointTwo`'s x- and y-
@@ -49,4 +90,7 @@ void main() {
     // check to a variable first, such as `pointsEqual`, then check the boolean
     // value of that in conditional statements.
 
+
+    
+ 
 }
